@@ -1,0 +1,41 @@
+
+# Ignore all CSV files (including large datasets)
+*.csv
+*.CSV
+
+# Ignore raw and processed data folders
+data/raw/
+data/processed/
+data/cleaned_data/
+
+# Ignore large data files
+*.parquet
+*.xlsx
+*.xls
+*.zip
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
